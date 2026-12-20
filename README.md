@@ -52,7 +52,7 @@ HunyuanVideo 1.5. `generic/`, `dd/` and `vlm/` hold the attribute-free, optical-
 | Stasis and motion (Sect. 4.5) | `python dd_analysis.py` |
 | Transition scores (Sect. 4.6) | `python placebo_lo.py emb` (summary in `placebo_lo.json`) |
 | Main diagnosis table and figure (Sect. 5) | `python analyze_chrono.py`, then `python mk_tab_main.py`, `python mk_fig_diag.py` |
-| Per-category table (Online Resource) | `python mk_tab_cat.py` |
+| Per-category table (Sect. 5.5) | `python mk_tab_cat.py` |
 | 2025 models against the reference, negative prompt (Sect. 5.4) | `python wan_real_ci.py`, `python noneg_paired.py` |
 | Example figures | `mk_fig_wan_ex.py`, `mk_fig_hv_ex.py` (need extracted frames in `wanex_frames/`) |
 
@@ -75,7 +75,7 @@ H1 compares real and generated clips; H2 compares repaired filmstrips.
 
 | paper | command |
 |---|---|
-| Human evaluation (Sect. 5.6, Sect. 7.4) and tables in the Online Resource | `python human_h1h2.py`, then `python mk_tab_human.py` |
+| Human evaluation tables (Sect. 5.6, Sect. 7.4) | `python human_h1h2.py`, then `python mk_tab_human.py` |
 | Questionnaires | `python mk_h1_html.py <frames_root> <out.html> SOURCE ...`, `python mk_h2_html.py <strip_dir> <out.html>` |
 
 ## Guidance (`guidance/`)
@@ -94,12 +94,12 @@ H1 compares real and generated clips; H2 compares repaired filmstrips.
 | Controlled renderer (Sect. 7.2) | `python controlled_repair.py`, `python monotone_arch.py` |
 | Baselines and no-swap ablation table (Sect. 7.2) | `python baselines_ablation.py` |
 | Multiple reversals (Sect. 7.2, Online Resource) | `python multiviol.py` |
-| Supervision versus swap (Online Resource) | `python ablation_sup.py` |
-| Margin against repair quality (Online Resource) | `python ablation_sweep.py` |
-| Monotone dynamics and progress floor (Sect. 7.3, Online Resource) | `python ms_dyn.py`, then `python mk_fig_dyn.py`; single runs: `monotone_dynamics.py`, `progress_floor.py` |
+| Supervision versus swap (Sect. 7.2) | `python ablation_sup.py` |
+| Margin against repair quality (Sect. 7.2) | `python ablation_sweep.py`; figure from the log: `python mk_fig_ablation.py` |
+| Monotone dynamics and progress floor (Sect. 7.3) | `python ms_dyn.py`, then `python mk_fig_dyn.py`; single runs: `monotone_dynamics.py`, `progress_floor.py` |
 | Fit of the increment parameterizations (Online Resource) | `python dynbaselines.py` |
 | Stable Diffusion content (Sect. 7.4) | `python sd_semisyn.py`, then `python mk_tab_sd.py`, `python mk_fig_sd_ex.py` |
-| Natural clips (Online Resource) | `python natural_repair.py OUTDIR`, then `python mk_tab_natrep.py` (needs the ChronoMagic-Bench archives) |
+| Natural clips (Sect. 8, Online Resource) | `python natural_repair.py OUTDIR`, then `python mk_tab_natrep.py` (needs the ChronoMagic-Bench archives) |
 | Cost of autoencoding (Sect. 7.5) | `python quality_cost.py` |
 | Readout breadth over sixteen processes (Online Resource) | `python readout_breadth.py` |
 

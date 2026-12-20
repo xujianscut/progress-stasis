@@ -1,4 +1,4 @@
-"""Faithfulness margin against repair quality (Online Resource 1): 15 autoencoders, swap weights {0, 0.1, 0.3, 1, 3}, three seeds.
+"""Faithfulness margin against repair quality (Sect. 7.2): 15 autoencoders, swap weights {0, 0.1, 0.3, 1, 3}, three seeds.
 The component ablation printed at the end sets z_a to 0 and 1, which presumes the scale fixed by the supervision term; the ablation
 reported in the paper is ablation_sup.py, whose margin uses the quantiles of z_a."""
 import os, numpy as np, torch, torch.nn as nn, torch.nn.functional as F

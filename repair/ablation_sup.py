@@ -1,4 +1,4 @@
-"""Supervision versus swap (Online Resource 1): four objectives, five seeds. Scale- and sign-free metrics: |corr|, margin between
+"""Supervision versus swap (Sect. 7.2): four objectives, five seeds. Scale- and sign-free metrics: |corr|, margin between
 the q05 and q95 quantiles of z_a, leakage under z_c resampling, and probe recovery."""
 import json, numpy as np, torch, importlib.util
 s=importlib.util.spec_from_file_location("ab","ablation_sweep.py"); ab=importlib.util.module_from_spec(s); s.loader.exec_module(ab)

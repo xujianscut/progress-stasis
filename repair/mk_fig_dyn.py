@@ -2,7 +2,7 @@
 import json, numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 d=json.load(open("results/ms_dyn_merged.json"))
 NZ=["0.0","0.5","1.0"]; X=[0,0.5,1.0]; COMP=["rust (chroma)","erosion (width)","char (darkness)"]
-C={"free":"#c0392b","mono":"#4a6274"}; LAB={"free":"unconstrained","mono":"monotone (ours)"}
+C={"free":"#c0392b","mono":"#4a6274"}; LAB={"free":"unconstrained","mono":"monotone"}
 for t in d["dyn"]:
     for nz in NZ: assert len(d["dyn"][t][nz])==6, (t,nz,len(d["dyn"][t][nz]))
 plt.rcParams.update({"font.size":8,"axes.spines.top":False,"axes.spines.right":False})
@@ -17,8 +17,8 @@ for j in range(3):
     ax[0,j].set_title(COMP[j]); ax[1,j].set_xlabel("increment noise")
     ax[0,j].set_ylim(-0.02,0.6)
 ax[0,0].set_ylabel("probe violation rate"); ax[1,0].set_ylabel("mean backward step\n(normalized)")
-ax[0,0].legend(frameon=False,fontsize=7,loc="upper left")
-fig.tight_layout(); fig.savefig("../figs/fig_dynamics_ms.pdf"); fig.savefig("fig_dynamics_ms.png",dpi=150)
+h,l=ax[0,0].get_legend_handles_labels(); fig.legend(h,l,frameon=False,fontsize=8,loc="upper center",ncol=3)
+fig.tight_layout(rect=(0,0,1,0.95)); fig.savefig("../figs/fig_dynamics_ms.pdf"); fig.savefig("fig_dynamics_ms.png",dpi=150)
 for t in ["free","mono"]:
     for nz in NZ:
         P=np.array([x["probeV"] for x in d["dyn"][t][nz]]); B=np.array([x["backmag"] for x in d["dyn"][t][nz]]); Lz=np.array([x["latentV"] for x in d["dyn"][t][nz]])
