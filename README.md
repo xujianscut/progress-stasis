@@ -85,7 +85,7 @@ H1 compares real and generated clips; H2 compares repaired filmstrips.
 | Post-hoc guidance and resampling on an injected reversal (Sect. 6.2) | `python posthoc_clip.py`, `python resample.py` |
 | Five readouts (Sect. 6.2) | `python multi_readout.py` |
 | In-loop guidance on Stable Diffusion v1.5 (Sect. 6.3) | `python guidance_sweep.py`, `python gsweep_ref.py`, then `python mk_fig_gsweep.py`, `python mk_fig_gsweep_ex.py` |
-| Questionnaire of the guidance study (Online Resource) | `python human_eval_page.py` |
+| Questionnaire of the guidance study (Sect. 6.3) | `python human_eval_page.py` |
 
 ## Repair (`repair/`)
 
@@ -93,7 +93,7 @@ H1 compares real and generated clips; H2 compares repaired filmstrips.
 |---|---|
 | Controlled renderer (Sect. 7.2) | `python controlled_repair.py`, `python monotone_arch.py` |
 | Baselines and no-swap ablation table (Sect. 7.2) | `python baselines_ablation.py` |
-| Multiple reversals (Sect. 7.2, Online Resource) | `python multiviol.py` |
+| Multiple reversals (Sect. 7.2) | `python multiviol.py` |
 | Supervision versus swap (Sect. 7.2) | `python ablation_sup.py` |
 | Margin against repair quality (Sect. 7.2) | `python ablation_sweep.py`; figure from the log: `python mk_fig_ablation.py` |
 | Monotone dynamics and progress floor (Sect. 7.3) | `python ms_dyn.py`, then `python mk_fig_dyn.py`; single runs: `monotone_dynamics.py`, `progress_floor.py` |

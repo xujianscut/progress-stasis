@@ -1,4 +1,4 @@
-"""Build the blind page of the SD-Turbo guidance study (Online Resource 1): for six noises, the low-attribute frame, the output
+"""Build the blind page of the SD-Turbo guidance study (Sect. 6.3): for six noises, the low-attribute frame, the output
 of strong in-loop CLIP guidance and the high-attribute generation, shuffled; annotators rank them by rust and mark
 same-object pairs and artifacts. Writes eval.html and eval_key.json."""
 import os, base64, io, json, numpy as np, torch, torch.nn.functional as F

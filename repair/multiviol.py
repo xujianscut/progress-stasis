@@ -1,4 +1,4 @@
-"""Clamp against isotonic projection with 1, 2 and 4 injected reversals (Sect. 7.2 and Online Resource 1): violation rate, total
+"""Clamp against isotonic projection with 1, 2 and 4 injected reversals (Sect. 7.2): violation rate, total
 latent modification and change of the frames that were not violated, over several autoencoder seeds.
 Usage: python multiviol.py [--seeds 0,1,...] [--out results/multiviol.json]
 """
