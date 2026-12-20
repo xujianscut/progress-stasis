@@ -1,4 +1,4 @@
-"""Post-hoc guidance against five frozen readouts (right of Fig. 6): CLIP direction, paraphrased CLIP direction, a learned
+"""Post-hoc guidance against five frozen readouts (Sect. 6.2): CLIP direction, paraphrased CLIP direction, a learned
 CNN attribute regressor, a noise-augmented regressor, and an ensemble. Each is scored by the same color probe."""
 import os, numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

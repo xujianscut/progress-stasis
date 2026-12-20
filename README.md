@@ -101,7 +101,7 @@ H1 compares real and generated clips; H2 compares repaired filmstrips.
 | Stable Diffusion content (Sect. 7.4) | `python sd_semisyn.py`, then `python mk_tab_sd.py`, `python mk_fig_sd_ex.py` |
 | Natural clips (Sect. 8, Online Resource) | `python natural_repair.py OUTDIR`, then `python mk_tab_natrep.py` (needs the ChronoMagic-Bench archives) |
 | Cost of autoencoding (Sect. 7.5) | `python quality_cost.py` |
-| Readout breadth over sixteen processes (Online Resource) | `python readout_breadth.py` |
+| Readout breadth over sixteen processes (Sect. 4.3) | `python readout_breadth.py > results/readout_breadth.log`, then `python mk_fig_breadth.py` |
 
 `results/` in `guidance/` and `repair/` holds the outputs behind the reported numbers. In the controlled renderer, training can end
 with a decoder that ignores the attribute latent; the scripts print the faithfulness margin of every autoencoder, and the

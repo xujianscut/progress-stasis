@@ -1,4 +1,4 @@
-"""Post-hoc latent guidance toward a CLIP readout on an injected reversal (Sect. 6.2, Fig. 5 and left of Fig. 6).
+"""Post-hoc latent guidance toward a CLIP readout on an injected reversal (Sect. 6.2).
 A late frame's latent is replaced by an early, low-attribute one and then optimized toward the isotonic readout
 target at two strengths. Scored with measures that do not use the guided readout: an orange-blue color probe and LPIPS."""
 import os, numpy as np, torch, torch.nn.functional as F

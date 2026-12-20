@@ -1,4 +1,4 @@
-"""Breadth of the CLIP readout on graded sequences of sixteen processes (Online Resource 1)."""
+"""Breadth of the CLIP readout on graded sequences of sixteen processes (Sect. 4.3); mk_fig_breadth.py draws the figure."""
 import os, numpy as np, torch, torch.nn.functional as F
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from PIL import Image

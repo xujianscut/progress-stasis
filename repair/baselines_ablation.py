@@ -1,4 +1,4 @@
-"""Baselines and the no-swap ablation in the controlled renderer (Table 3): unconstrained decoding, temporal smoothing,
+"""Baselines and the no-swap ablation in the controlled renderer (Sect. 7.2): unconstrained decoding, temporal smoothing,
 cumulative clamp and isotonic projection through the same autoencoder, and isotonic projection without the swap term, over several
 autoencoder seeds. Usage: python baselines_ablation.py [--seeds 0,1,...] [--out results/baselines_ablation.json]
 """

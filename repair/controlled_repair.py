@@ -1,5 +1,5 @@
 """Controlled renderer (Sect. 7.2): isotonic projection of the encoded attribute on injected reversals over eight seeds, the
-disentanglement check, and the trajectory figure. fig_gaming_bar draws the left panel of Fig. 6 from the numbers in
+disentanglement check, and the trajectory figure. fig_gaming_bar draws the left panel of the readout-gaming bar figure (Sect. 6.2) from the numbers in
 ../guidance/results/posthoc_clip.log and resample.log."""
 import os, numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 import matplotlib; matplotlib.use("Agg")
