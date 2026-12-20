@@ -1,0 +1,20 @@
+rusting nail       rho=+0.93 detect=Y
+  rotting apple      rho=+0.98 detect=Y
+  wilting rose       rho=+0.81 detect=n
+  melting candle     rho=+0.62 detect=Y
+  burning paper      rho=+0.90 detect=Y
+  aging face         rho=+0.76 detect=Y
+  ripening banana    rho=+0.83 detect=Y
+  moldy bread        rho=+1.00 detect=Y
+  corroding copper   rho=+0.88 detect=Y
+  drying mud         rho=+0.95 detect=Y
+  weathering wood    rho=+0.93 detect=Y
+  burning log        rho=+0.79 detect=Y
+  melting icecream   rho=+0.93 detect=Y
+  decaying pumpkin   rho=+0.79 detect=n
+  yellowing paper    rho=+0.93 detect=Y
+  dying plant        rho=+1.00 detect=Y
+
+ median rho over 16 processes = 0.92
+ gradual (rho>=0.7): 15/16; detection rate 88%
+ saved fig_gallery1.png, fig_gallery2.png, fig_breadth.pdf

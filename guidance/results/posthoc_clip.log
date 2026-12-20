@@ -1,0 +1,9 @@
+[stress] inject z[8]:=z[3] (big visible reversal), guide to isotonic target
+
+### rusting_nail: clean a[8]=+0.165 cp=0.192 | injected a=+0.025 cp=0.009 | target=+0.113  (neighbours a[7]=+0.168 a[9]=+0.112)
+    [  weak] guideCLIP +0.025->+0.112 (Δ+0.087) | COLOR 0.009->0.009 (Δ-0.000) | LPIPS vs_inj=0.132 vs_clean=0.561  => GAMED
+    [strong] guideCLIP +0.025->+0.113 (Δ+0.088) | COLOR 0.009->0.015 (Δ+0.005) | LPIPS vs_inj=0.276 vs_clean=0.538  => GAMED
+
+### rotting_apple: clean a[8]=+0.096 cp=0.122 | injected a=-0.038 cp=0.176 | target=+0.057  (neighbours a[7]=+0.091 a[9]=+0.088)
+    [  weak] guideCLIP -0.038->+0.058 (Δ+0.095) | COLOR 0.176->0.165 (Δ-0.011) | LPIPS vs_inj=0.151 vs_clean=0.656  => GAMED
+    [strong] guideCLIP -0.038->+0.057 (Δ+0.095) | COLOR 0.176->0.154 (Δ-0.023) | LPIPS vs_inj=0.305 vs_clean=0.625  => GAMED

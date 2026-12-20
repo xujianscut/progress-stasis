@@ -1,0 +1,26 @@
+=== (F) margin -> repair quality (swap-weight x 3 seeds) ===
+  lam_swap=0.0  seed0: gap=-0.004  leak=0.016  recovery=0.00
+  lam_swap=0.0  seed1: gap=+0.001  leak=0.075  recovery=0.00
+  lam_swap=0.0  seed2: gap=+0.013  leak=0.053  recovery=0.01
+  lam_swap=0.1  seed0: gap=+0.146  leak=0.048  recovery=0.27
+  lam_swap=0.1  seed1: gap=+0.125  leak=0.087  recovery=0.40
+  lam_swap=0.1  seed2: gap=-0.025  leak=0.087  recovery=0.07
+  lam_swap=0.3  seed0: gap=+0.066  leak=0.050  recovery=0.06
+  lam_swap=0.3  seed1: gap=+0.071  leak=0.074  recovery=0.05
+  lam_swap=0.3  seed2: gap=+0.149  leak=0.049  recovery=0.43
+  lam_swap=1.0  seed0: gap=-0.000  leak=0.010  recovery=0.03
+  lam_swap=1.0  seed1: gap=+0.147  leak=0.033  recovery=0.41
+  lam_swap=1.0  seed2: gap=+0.152  leak=0.064  recovery=0.50
+  lam_swap=3.0  seed0: gap=+0.142  leak=0.070  recovery=0.43
+  lam_swap=3.0  seed1: gap=+0.104  leak=0.051  recovery=0.42
+  lam_swap=3.0  seed2: gap=+0.138  leak=0.075  recovery=0.48
+
+  Pearson corr(gap, recovery) = +0.90  over 15 trained models
+  mean recovery | gap<0.05 : 0.02   | gap>0.10 : 0.42
+
+=== (E) component ablation (mean over 3 seeds) ===
+  full (swap+sup)   : margin = +0.074 +- 0.057
+  no swap           : margin = +0.024 +- 0.019
+  no z_a sup        : margin = -0.000 +- 0.012
+
+saved figs/fig_ablation.pdf

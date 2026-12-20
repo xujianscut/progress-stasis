@@ -1,0 +1,8 @@
+=== dynamics BASELINES: fit at noise=0, mean+/-std over 4 seeds ===
+  dynamics           traj_MSE               endpoint_err           ratio
+  unconstrained      0.0325 +/- 0.0094      0.2101 +/- 0.0718     1.00x
+  softplus (ours)    0.0723 +/- 0.0467      0.2201 +/- 0.0507     2.22x
+  projected-clamp    0.0698 +/- 0.0365      0.2277 +/- 0.0759     2.15x
+  endpoint-cond*     0.0734 +/- 0.0484      0.2257 +/- 0.0570     2.26x
+  saturating-gated   0.0747 +/- 0.0406      0.2567 +/- 0.0802     2.30x
+  [*] endpoint-cond is given the true final attribute (privileged upper bound).

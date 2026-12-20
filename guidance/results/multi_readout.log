@@ -1,0 +1,16 @@
+[build SD grid]
+  seq 0 done
+  seq 1 done
+  seq 2 done
+  seq 3 done
+  seq 4 done
+  seq 5 done
+
+=== FIVE frozen readouts, same guidance, same independent probe (6 sequences) ===
+             readout readout gain indep-probe gain  verdict
+       CLIP-B/32 dir         1.00             0.02    GAMED
+     CLIP paraphrase         1.00             0.00    GAMED
+   learned regressor         1.00             0.32  partial
+    robust regressor         1.00             0.26  partial
+     ensemble(1+2+3)         1.00             0.23    GAMED
+ saved fig_multireadout.pdf

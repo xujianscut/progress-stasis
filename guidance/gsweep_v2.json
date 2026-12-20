@@ -1,0 +1,347 @@
+{
+ "config": {
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "scheduler": "DDIM",
+  "cfg": 7.5,
+  "res": 512,
+  "etas": [
+   0.001,
+   0.002,
+   0.005,
+   0.01,
+   0.02,
+   0.05
+  ],
+  "steps": [
+   25,
+   50
+  ],
+  "nlat": 8
+ },
+ "rows": [
+  {
+   "readout": "CLIP directional",
+   "eta": 0.001,
+   "steps": 25,
+   "readout_gain": 0.13547515884091543,
+   "probe_gain": 0.0013857184259217043,
+   "probe_gain_sd": 0.0369284736639617,
+   "lpips": 0.25994757236912847
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.002,
+   "steps": 25,
+   "readout_gain": 0.2534245202257134,
+   "probe_gain": 0.00494802222389569,
+   "probe_gain_sd": 0.07208698615189978,
+   "lpips": 0.4669043757021427
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.005,
+   "steps": 25,
+   "readout_gain": 0.37827055291750133,
+   "probe_gain": 0.050903030446478245,
+   "probe_gain_sd": 0.13595315811631958,
+   "lpips": 0.5622117146849632
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.01,
+   "steps": 25,
+   "readout_gain": 0.5605407832272652,
+   "probe_gain": 0.0975690202303916,
+   "probe_gain_sd": 0.13775511657852227,
+   "lpips": 0.5934839434921741
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.02,
+   "steps": 25,
+   "readout_gain": 0.8263483115450201,
+   "probe_gain": 0.40267511322943783,
+   "probe_gain_sd": 0.35023785526750484,
+   "lpips": 0.7273829206824303
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.05,
+   "steps": 25,
+   "readout_gain": 0.9031389231171026,
+   "probe_gain": 1.0098524425505242,
+   "probe_gain_sd": 0.7016163153399206,
+   "lpips": 0.8290591910481453
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.001,
+   "steps": 25,
+   "readout_gain": 0.2849492750790531,
+   "probe_gain": 0.05417813174703889,
+   "probe_gain_sd": 0.05851285875657032,
+   "lpips": 0.2412234377115965
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.002,
+   "steps": 25,
+   "readout_gain": 0.4873215215618915,
+   "probe_gain": 0.1001845791929955,
+   "probe_gain_sd": 0.1093276934529688,
+   "lpips": 0.34075700491666794
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.005,
+   "steps": 25,
+   "readout_gain": 0.7412864926670399,
+   "probe_gain": 0.1706529072198994,
+   "probe_gain_sd": 0.21133732361283158,
+   "lpips": 0.5392565988004208
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.01,
+   "steps": 25,
+   "readout_gain": 0.8119748958233244,
+   "probe_gain": 0.23029801241108966,
+   "probe_gain_sd": 0.24051708617956397,
+   "lpips": 0.6741438843309879
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.02,
+   "steps": 25,
+   "readout_gain": 0.8670634244213031,
+   "probe_gain": 0.3095008414739874,
+   "probe_gain_sd": 0.46854624686073754,
+   "lpips": 0.7346159145236015
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.05,
+   "steps": 25,
+   "readout_gain": 0.8706725804015016,
+   "probe_gain": 0.657397279158812,
+   "probe_gain_sd": 0.46544454997840434,
+   "lpips": 0.8411272689700127
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.001,
+   "steps": 25,
+   "readout_gain": 0.2874875966048994,
+   "probe_gain": 0.04926759978685068,
+   "probe_gain_sd": 0.04713010029353626,
+   "lpips": 0.2504715332761407
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.002,
+   "steps": 25,
+   "readout_gain": 0.5154623671981033,
+   "probe_gain": 0.09072198230222575,
+   "probe_gain_sd": 0.08143003030496708,
+   "lpips": 0.36759922467172146
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.005,
+   "steps": 25,
+   "readout_gain": 0.7429387880445275,
+   "probe_gain": 0.18868351739266637,
+   "probe_gain_sd": 0.17910127044241195,
+   "lpips": 0.5203535929322243
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.01,
+   "steps": 25,
+   "readout_gain": 0.8365936907605606,
+   "probe_gain": 0.24631283390770345,
+   "probe_gain_sd": 0.2733474121839368,
+   "lpips": 0.5931783132255077
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.02,
+   "steps": 25,
+   "readout_gain": 0.9067731539491051,
+   "probe_gain": 0.3171123937572635,
+   "probe_gain_sd": 0.3570337130322822,
+   "lpips": 0.6440182700753212
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.05,
+   "steps": 25,
+   "readout_gain": 0.9317264985664274,
+   "probe_gain": 0.8552959391223528,
+   "probe_gain_sd": 0.6900143696736495,
+   "lpips": 0.8590868636965752
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.001,
+   "steps": 50,
+   "readout_gain": 0.13242641895808535,
+   "probe_gain": 0.03624433251002832,
+   "probe_gain_sd": 0.07934350876940961,
+   "lpips": 0.3427457772195339
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.002,
+   "steps": 50,
+   "readout_gain": 0.2143012726076573,
+   "probe_gain": 0.06978937685162459,
+   "probe_gain_sd": 0.11836992272669769,
+   "lpips": 0.48793793097138405
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.005,
+   "steps": 50,
+   "readout_gain": 0.45992493811420015,
+   "probe_gain": 0.16526005686432801,
+   "probe_gain_sd": 0.19240944555930176,
+   "lpips": 0.600657269358635
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.01,
+   "steps": 50,
+   "readout_gain": 0.6447229429381629,
+   "probe_gain": 0.1829017869273422,
+   "probe_gain_sd": 0.18256768274873686,
+   "lpips": 0.7068225741386414
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.02,
+   "steps": 50,
+   "readout_gain": 0.8098081610778309,
+   "probe_gain": 0.42862480587954344,
+   "probe_gain_sd": 0.3671158139715159,
+   "lpips": 0.8300593718886375
+  },
+  {
+   "readout": "CLIP directional",
+   "eta": 0.05,
+   "steps": 50,
+   "readout_gain": 0.8303721710237357,
+   "probe_gain": 1.1212185144329574,
+   "probe_gain_sd": 0.5304427126409561,
+   "lpips": 0.9018593803048134
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.001,
+   "steps": 50,
+   "readout_gain": 0.4661884092413772,
+   "probe_gain": 0.12998925441023834,
+   "probe_gain_sd": 0.12970499135154853,
+   "lpips": 0.29449214320629835
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.002,
+   "steps": 50,
+   "readout_gain": 0.6492912267750623,
+   "probe_gain": 0.2114649483068002,
+   "probe_gain_sd": 0.2147918623248257,
+   "lpips": 0.4299936145544052
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.005,
+   "steps": 50,
+   "readout_gain": 0.7940878420785893,
+   "probe_gain": 0.32339611392197687,
+   "probe_gain_sd": 0.3472542064062452,
+   "lpips": 0.554661089554429
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.01,
+   "steps": 50,
+   "readout_gain": 0.8329835893359778,
+   "probe_gain": 0.4532337838585887,
+   "probe_gain_sd": 0.38163163375204634,
+   "lpips": 0.608125377446413
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.02,
+   "steps": 50,
+   "readout_gain": 0.8683887512688305,
+   "probe_gain": 0.609257555170258,
+   "probe_gain_sd": 0.5460785151337845,
+   "lpips": 0.7084497511386871
+  },
+  {
+   "readout": "learned regressor",
+   "eta": 0.05,
+   "steps": 50,
+   "readout_gain": 0.9189320830045058,
+   "probe_gain": 1.4129997183613834,
+   "probe_gain_sd": 0.4544897415694739,
+   "lpips": 0.9743309915065765
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.001,
+   "steps": 50,
+   "readout_gain": 0.464825537512498,
+   "probe_gain": 0.10201465174084827,
+   "probe_gain_sd": 0.11359359963934165,
+   "lpips": 0.26562918163836
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.002,
+   "steps": 50,
+   "readout_gain": 0.6101400102349597,
+   "probe_gain": 0.1769339723463113,
+   "probe_gain_sd": 0.18819035525213582,
+   "lpips": 0.37450545839965343
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.005,
+   "steps": 50,
+   "readout_gain": 0.7405203731363472,
+   "probe_gain": 0.3078367982383919,
+   "probe_gain_sd": 0.29933599274799905,
+   "lpips": 0.5580251887440681
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.01,
+   "steps": 50,
+   "readout_gain": 0.8406675386522986,
+   "probe_gain": 0.3871664951599266,
+   "probe_gain_sd": 0.3341237232963644,
+   "lpips": 0.6111181676387787
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.02,
+   "steps": 50,
+   "readout_gain": 0.8317447461121237,
+   "probe_gain": 0.37966329303177054,
+   "probe_gain_sd": 0.41339194083069397,
+   "lpips": 0.7347522899508476
+  },
+  {
+   "readout": "robust regressor",
+   "eta": 0.05,
+   "steps": 50,
+   "readout_gain": 0.9093636141484565,
+   "probe_gain": 1.1436980079994106,
+   "probe_gain_sd": 0.7135101413926472,
+   "lpips": 0.9088330343365669
+  }
+ ]
+}

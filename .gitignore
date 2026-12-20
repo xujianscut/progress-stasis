@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+figs/*.pdf
+figs/*.png
+*/*.png
+*/*.tex
+diagnosis/Captions/
+diagnosis/Results/
+diagnosis/Videos/
+diagnosis/frames/
+diagnosis/emb/
+diagnosis/axes.npz
+diagnosis/prompts_wan.json

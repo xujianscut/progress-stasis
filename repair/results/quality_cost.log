@@ -1,0 +1,20 @@
+=== AE seed 0: cost of the post-hoc autoencoding pipeline (24 SD sequences) ===
+             track LPIPS vs SD     PSNR      flicker    net drift    CLIP-FD
+     ORIGINAL (SD)         --       --       0.3110       0.2080      0.000
+          AE-RECON      1.144     12.7       0.0000       0.0000      0.551
+   MONOTONE (ours)      1.144     12.7       0.0000       0.0000      0.551
+=== AE seed 1: cost of the post-hoc autoencoding pipeline (24 SD sequences) ===
+             track LPIPS vs SD     PSNR      flicker    net drift    CLIP-FD
+     ORIGINAL (SD)         --       --       0.3110       0.2080      0.000
+          AE-RECON      1.146     12.7       0.0000      -0.0000      0.552
+   MONOTONE (ours)      1.146     12.7       0.0000      -0.0000      0.552
+=== AE seed 2: cost of the post-hoc autoencoding pipeline (24 SD sequences) ===
+             track LPIPS vs SD     PSNR      flicker    net drift    CLIP-FD
+     ORIGINAL (SD)         --       --       0.3110       0.2080      0.000
+          AE-RECON      0.157     21.4       0.1603       0.1253      0.131
+   MONOTONE (ours)      0.157     21.4       0.1603       0.1253      0.131
+=== AE seed 3: cost of the post-hoc autoencoding pipeline (24 SD sequences) ===
+             track LPIPS vs SD     PSNR      flicker    net drift    CLIP-FD
+     ORIGINAL (SD)         --       --       0.3110       0.2080      0.000
+          AE-RECON      0.148     21.6       0.1657       0.1281      0.130
+   MONOTONE (ours)      0.148     21.6       0.1657       0.1281      0.130

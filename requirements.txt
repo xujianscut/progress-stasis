@@ -1,0 +1,13 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+Pillow
+# GPU scripts (feature extraction, guidance, repair)
+torch
+torchvision
+transformers>=4.57,<5
+diffusers
+accelerate
+lpips
+opencv-python
